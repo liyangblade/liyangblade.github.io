@@ -255,6 +255,9 @@ Selected Patents
 -----
 <p align="justify">
 <div class="paper-entry">
+[P22] 梁华俊、<strong>李洋</strong>、刘亚锋，“混合远近场设备活跃检测方法、装置和程序产品”，申请号：202611829325.X，申请日期：2026年11月18日
+ </div>
+<div class="paper-entry">
 [P21] 张文涛、王艺堃、<strong>李洋</strong>、夏明华、王昭诚，“一种面向无蜂窝系统的向量量化波束赋形学习系统和方法”，申请号：202611058200.1，申请日期：2026年7月16日
  </div>
 <div class="paper-entry">
