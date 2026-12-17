@@ -6,6 +6,8 @@ author_profile: true
 redirect_from: 
   - /photos.html
 ---
+<img title="Wentao's presentation in IEEE GLOBECOM (Macau, China, Dec. 2026)" src="../images/2026_12_09.jpg" width="40%">  
+Wentao's presentation in IEEE GLOBECOM (Macau, China, Dec. 2026)
 
 <img title="Dinner with group members in Jul. 2026" src="../images/2026_07_07.jpg" width="40%">  
 Lunch with group members in Jul. 2026   
